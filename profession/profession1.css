@@ -1,0 +1,8 @@
+<!-- profession/styles.css -->
+body{font-family:Inter,Arial;margin:0;padding:20px;background:#f6f8fb}
+.resume{max-width:1000px;margin:20px auto;background:#fff;padding:20px;border-radius:10px}
+header{display:flex;justify-content:space-between;align-items:center}
+.two-col{display:grid;grid-template-columns:260px 1fr;gap:20px;padding-top:18px}
+.btn{padding:8px 12px;background:#0b74de;color:#fff;border-radius:6px;text-decoration:none}
+.btn.ghost{background:transparent;border:1px solid #0b74de;color:#0b74de}
+@media(max-width:800px){.two-col{grid-template-columns:1fr}.actions{margin-top:10px}}
