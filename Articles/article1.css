@@ -1,0 +1,6 @@
+body{font-family:Georgia,serif;margin:0;padding:30px;background:#fff;color:#111}
+.container{max-width:760px;margin:0 auto}
+.meta{color:#6b7280}
+.toc{background:#f9fafb;padding:12px;border-radius:8px;margin:16px 0}
+.progress{height:4px;background:#eee;border-radius:2px;overflow:hidden}
+.progress::after{content:'';display:block;height:100%;width:0;background:#0b74de}
