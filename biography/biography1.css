@@ -1,0 +1,14 @@
+*{box-sizing:border-box}
+body{font-family:system-ui,Segoe UI,Arial;margin:0;color:#0b0b0b}
+.bio-container{display:grid;grid-template-columns:300px 1fr;min-height:100vh}
+.sidebar{padding:28px;background:#f5f7fb}
+.avatar{width:100%;border-radius:8px}
+.role{color:#6b7280}
+.btn{display:inline-block;margin-top:12px;padding:8px 12px;background:#111;color:#fff;border-radius:6px;text-decoration:none}
+.bio-main{padding:28px}
+.timeline{list-style:none;padding:0}
+.timeline li{padding:12px 0;border-left:3px solid #eee;margin-left:12px;position:relative}
+.timeline li::before{content:'';position:absolute;left:-10px;top:12px;width:8px;height:8px;background:#0b74de;border-radius:50%}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{background:#f0f4ff;padding:6px 8px;border-radius:999px}
+@media(max-width:900px){.bio-container{grid-template-columns:1fr;}.sidebar{display:flex;gap:12px;align-items:center}}

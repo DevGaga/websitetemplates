@@ -1,0 +1,60 @@
+<!-- business/index.html -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Acme Co — Professional Business Template</title>
+  <link rel="stylesheet" href="Business/index.css">
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="#">Acme Co</a>
+    <button id="nav-toggle" aria-label="Toggle menu">☰</button>
+    <nav id="nav-menu" class="nav-menu">
+      <a href="#services">Services</a>
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div>
+      <h1>Build smarter. Grow faster.</h1>
+      <p>Strategy, design and technology for modern businesses.</p>
+      <a class="btn" href="#contact">Get a Quote</a>
+    </div>
+    <img src="https://picsum.photos/800/400?business" alt="office">
+  </section>
+
+  <section id="services" class="cards">
+    <article>
+      <h3>Consulting</h3>
+      <p>Market-driven product strategy and roadmap planning.</p>
+    </article>
+    <article>
+      <h3>Design</h3>
+      <p>Branding and UI design that converts.</p>
+    </article>
+    <article>
+      <h3>Engineering</h3>
+      <p>Robust web & mobile development.</p>
+    </article>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact us</h2>
+    <form id="contact-form">
+      <input name="name" placeholder="Your name" required>
+      <input type="email" name="email" placeholder="Email" required>
+      <textarea name="message" placeholder="Message" required></textarea>
+      <button>Send</button>
+    </form>
+    <p class="note">This form is static — integrate with your backend or Formspree.</p>
+  </section>
+
+  <footer class="foot">© <span id="year"></span> Acme Co • Made with care</footer>
+  <script src="Business\business.js"></script>
+</body>
+</html>
