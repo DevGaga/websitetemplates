@@ -1,60 +1,238 @@
-<!-- business/index.html -->
-<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Acme Co — Professional Business Template</title>
-  <link rel="stylesheet" href="index.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CorporatePro — Grow Your Business</title>
+  <meta name="description" content="Professional services to help your business grow — strategy, design, and development." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="index.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop stop-color='%230b74de'/%3E%3Cstop offset='1' stop-color='%23ff6b6b'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='50' cy='50' r='46' fill='url(%23g)'/%3E%3Ctext x='50' y='58' font-size='40' font-family='Poppins' text-anchor='middle' fill='white'%3ECP%3C/text%3E%3C/svg%3E" />
 </head>
 <body>
-  <header class="nav">
-    <a class="brand" href="#">Acme Co</a>
-    <button id="nav-toggle" aria-label="Toggle menu">☰</button>
-    <nav id="nav-menu" class="nav-menu">
+  <!-- Header / Navigation -->
+  <header class="nav" id="top">
+    <a class="brand" href="#top"><span class="logo">⧉</span> CorporatePro</a>
+    <nav class="nav-links" id="nav">
       <a href="#services">Services</a>
-      <a href="#projects">Projects</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
+      <a href="#work">Work</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact" class="btn sm">Contact</a>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">🌙</button>
     </nav>
+    <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">☰</button>
   </header>
 
-  <section class="hero">
-    <div>
-      <h1>Build smarter. Grow faster.</h1>
-      <p>Strategy, design and technology for modern businesses.</p>
-      <a class="btn" href="#contact">Get a Quote</a>
+  <!-- Hero -->
+  <section class="hero reveal">
+    <div class="hero-inner">
+      <h1>Build smarter. <span class="grad">Grow faster.</span></h1>
+      <p>We design and develop high‑impact solutions that help modern businesses scale.</p>
+      <div class="cta">
+        <a href="#services" class="btn lg">Our Services</a>
+        <a href="#contact" class="btn ghost lg">Get a Quote</a>
+      </div>
+      <div class="stats">
+        <div><strong>120+</strong><span>Projects</span></div>
+        <div><strong>48</strong><span>Clients</span></div>
+        <div><strong>98%</strong><span>Satisfaction</span></div>
+      </div>
     </div>
-    <img src="https://picsum.photos/800/400?business" alt="office">
+    <div class="hero-art" aria-hidden="true">
+      <div class="blob b1"></div>
+      <div class="blob b2"></div>
+      <div class="blob b3"></div>
+    </div>
   </section>
 
-  <section id="services" class="cards">
-    <article>
-      <h3>Consulting</h3>
-      <p>Market-driven product strategy and roadmap planning.</p>
-    </article>
-    <article>
-      <h3>Design</h3>
-      <p>Branding and UI design that converts.</p>
-    </article>
-    <article>
-      <h3>Engineering</h3>
-      <p>Robust web & mobile development.</p>
-    </article>
+  <!-- Services -->
+  <section id="services" class="section reveal">
+    <header class="section-head">
+      <h2>What we do</h2>
+      <p>End‑to‑end services tailored for growth.</p>
+    </header>
+    <div class="cards">
+      <article class="card">
+        <div class="icon" aria-hidden="true">💡</div>
+        <h3>Strategy</h3>
+        <p>Market research, product discovery, roadmaps, and go‑to‑market planning.</p>
+        <a href="#contact" class="link">Book a workshop →</a>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">🎨</div>
+        <h3>Design</h3>
+        <p>Branding, UI/UX, design systems, and prototypes that users love.</p>
+        <a href="#work" class="link">See case studies →</a>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">⚙️</div>
+        <h3>Engineering</h3>
+        <p>Fast, secure websites and apps with modern tech and best practices.</p>
+        <a href="#contact" class="link">Get a build quote →</a>
+      </article>
+    </div>
   </section>
 
-  <section id="contact" class="contact">
-    <h2>Contact us</h2>
-    <form id="contact-form">
-      <input name="name" placeholder="Your name" required>
-      <input type="email" name="email" placeholder="Email" required>
-      <textarea name="message" placeholder="Message" required></textarea>
-      <button>Send</button>
+  <!-- Work / Portfolio -->
+  <section id="work" class="section alt reveal">
+    <header class="section-head">
+      <h2>Recent work</h2>
+      <p>A selection of projects delivered with measurable outcomes.</p>
+    </header>
+    <div class="grid work-grid">
+      <figure class="work-item">
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=1200&auto=format&fit=crop" alt="Team collaborating"/>
+        <figcaption>
+          <h4>NovaCRM</h4>
+          <p>+37% lead conversion after redesign.</p>
+        </figcaption>
+      </figure>
+      <figure class="work-item">
+        <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=1200&auto=format&fit=crop" alt="Dashboard screenshot"/>
+        <figcaption>
+          <h4>Metricly</h4>
+          <p>Analytics SaaS, shipped in 6 weeks.</p>
+        </figcaption>
+      </figure>
+      <figure class="work-item">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1200&auto=format&fit=crop" alt="Developer at work"/>
+        <figcaption>
+          <h4>WaveTunes</h4>
+          <p>Streaming landing with 2.1× conversions.</p>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Testimonials Slider -->
+  <section class="section reveal">
+    <header class="section-head"><h2>Clients love us</h2><p>Here’s what they say.</p></header>
+    <div class="slider" id="slider">
+      <article class="slide active">
+        <p>“CorporatePro transformed our product and brand. We shipped faster than ever.”</p>
+        <div class="author"><img src="https://i.pravatar.cc/60?img=8" alt="Client"/><span>Mary — Nova Labs</span></div>
+      </article>
+      <article class="slide">
+        <p>“Strong engineering + clean design. Our conversions jumped 37% in a month.”</p>
+        <div class="author"><img src="https://i.pravatar.cc/60?img=12" alt="Client"/><span>James — Metricly</span></div>
+      </article>
+      <article class="slide">
+        <p>“A reliable partner — from strategy to delivery. Highly recommend.”</p>
+        <div class="author"><img src="https://i.pravatar.cc/60?img=22" alt="Client"/><span>Aisha — RetailCo</span></div>
+      </article>
+      <div class="slider-controls">
+        <button id="prev" aria-label="Previous testimonial">‹</button>
+        <button id="next" aria-label="Next testimonial">›</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section id="pricing" class="section alt reveal">
+    <header class="section-head">
+      <h2>Simple pricing</h2>
+      <p>Pick a plan that fits your stage. Cancel anytime.</p>
+    </header>
+    <div class="pricing">
+      <article class="price-card">
+        <h3>Starter</h3>
+        <p class="price"><span>$</span>899</p>
+        <ul>
+          <li>Single-page website</li>
+          <li>Basic SEO setup</li>
+          <li>Email support</li>
+        </ul>
+        <a href="#contact" class="btn block">Choose Starter</a>
+      </article>
+      <article class="price-card featured">
+        <div class="badge">Popular</div>
+        <h3>Business</h3>
+        <p class="price"><span>$</span>1,999</p>
+        <ul>
+          <li>Up to 6 pages</li>
+          <li>Custom design & assets</li>
+          <li>Contact forms + analytics</li>
+        </ul>
+        <a href="#contact" class="btn block">Choose Business</a>
+      </article>
+      <article class="price-card">
+        <h3>Pro</h3>
+        <p class="price"><span>$</span>3,499</p>
+        <ul>
+          <li>10+ pages</li>
+          <li>Blog/portfolio sections</li>
+          <li>Priority support</li>
+        </ul>
+        <a href="#contact" class="btn block">Choose Pro</a>
+      </article>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="section reveal">
+    <header class="section-head"><h2>Frequently asked questions</h2></header>
+    <div class="faq" id="faqList">
+      <details>
+        <summary>How long does a typical project take?</summary>
+        <p>Most websites are delivered within 2–4 weeks depending on scope.</p>
+      </details>
+      <details>
+        <summary>Do you provide content and images?</summary>
+        <p>We can supply licensed stock images and guide your copywriting.</p>
+      </details>
+      <details>
+        <summary>Is SEO included?</summary>
+        <p>Yes — we set up metadata, sitemaps, and performance best practices.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section alt reveal">
+    <header class="section-head"><h2>Let’s talk</h2><p>Tell us about your project. We’ll reply within 24 hours.</p></header>
+    <form class="contact" id="contactForm" novalidate>
+      <div class="two">
+        <label>Name<input name="name" required placeholder="Jane Doe"/></label>
+        <label>Email<input type="email" name="email" required placeholder="jane@example.com"/></label>
+      </div>
+      <label>Budget<select name="budget" required>
+        <option value="">Select…</option>
+        <option>Below $1,000</option>
+        <option>$1,000–$3,000</option>
+        <option>$3,000–$5,000</option>
+        <option>$5,000+</option>
+      </select></label>
+      <label>Message<textarea name="message" rows="5" required placeholder="Project goals, timeline, links..."></textarea></label>
+      <button class="btn lg" type="submit">Send Message</button>
+      <p class="form-note">This is a static form. Connect to Formspree, Netlify Forms, or your backend.</p>
     </form>
-    <p class="note">This form is static — integrate with your backend or Formspree.</p>
   </section>
 
-  <footer class="foot">© <span id="year"></span> Acme Co • Made with care</footer>
+  <footer class="foot">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="#top"><span class="logo">⧉</span> CorporatePro</a>
+        <p>Strategy, design, and engineering for modern businesses.</p>
+      </div>
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#work">Work</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="socials">
+        <a aria-label="Twitter" href="#">𝕏</a>
+        <a aria-label="LinkedIn" href="#">in</a>
+        <a aria-label="Instagram" href="#">◎</a>
+      </div>
+    </div>
+    <p class="copy">© <span id="year"></span> CorporatePro. All rights reserved.</p>
+  </footer>
+
+  <button class="backtotop" id="backToTop" aria-label="Back to top">↑</button>
+
   <script src="business.js"></script>
 </body>
 </html>
